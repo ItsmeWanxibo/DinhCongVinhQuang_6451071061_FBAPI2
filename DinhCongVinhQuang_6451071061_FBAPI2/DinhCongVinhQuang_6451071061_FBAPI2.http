@@ -1,0 +1,6 @@
+@DinhCongVinhQuang_6451071061_FBAPI2_HostAddress = http://localhost:5251
+
+GET {{DinhCongVinhQuang_6451071061_FBAPI2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
